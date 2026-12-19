@@ -1,7 +1,7 @@
 <h1>Hi 👋, I'm aboubaker</h1>
 <h3>Junior full-stack developer</h3>
 
-- 🌐 Check my [Portfolio](https://aboubakeridhamide.github.io/root-portfolio/)
+- 🌐 Check my [Portfolio](https://aboubakeridhamide.github.io/me/)
 
 - 📫 How to reach me **aboubakeridbsn@gmail.com**
   
